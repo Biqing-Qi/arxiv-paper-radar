@@ -2,7 +2,7 @@
   "dates": [
     "2026-12-04"
   ],
-  "generated_at": "2026-12-03T22:03:34.667555+00:00",
+  "generated_at": "2026-12-04T11:27:57.830362+00:00",
   "latest_date": "2026-12-04",
   "papers": [
     {
@@ -517,6 +517,94 @@
       ],
       "updated": "2026-07-16T03:19:53+00:00",
       "url": "http://arxiv.org/abs/2607.14522v1"
+    },
+    {
+      "abstract": "Masked Diffusion LLMs can accelerate language generation through parallel decoding, but unmasking incompatible token combinations can degrade quality. Recent attention-based dependency-aware samplers construct a graph where the masked positions are nodes and the edges correspond to direct attention map weights. Though achieving impressive acceleration, these consider only direct or single-hop relations in the graph, disregarding multi-hop connectivity. We introduce GRID -- Graph Resistance Independent Decoding -- a training-free sampler that replaces the direct-edge coupling score with effective resistance, a parameter-free connectivity measure that aggregates both direct and indirect routes between masked positions. To analyze how samplers perform on complex multi-hop graph structures, we introduce Dep-Bench, a controlled benchmark with five datasets spanning four graph structures and known dependencies at varying depths. On Dep-Bench, GRID's advantage over direct-edge methods grows consistently with depth. On ParallelBench, a public benchmark focused on parallel decoding, GRID achieves up to 2x decoding-step speedup over the fastest competing sampler, for a given quality threshold of 95% of the category-level top-1 score. Finally, across 16 leading model and LLM reasoning benchmark combinations, GRID achieves 3-10x speedup over top-1 decoding and 7-11% improvement over the fastest competing sampler, at comparable accuracy. The combined results validate that multi-hop connectivity is a valuable and underutilized signal for dependency-aware parallel decoding.",
+      "arxiv_id": "2612.06029v1",
+      "authors": [
+        "Harel Mendelman",
+        "Shaked Brody",
+        "Roi Ronen",
+        "Tsachi Blau",
+        "Niv Nayman",
+        "Shai Mazor",
+        "Ronen Talmon",
+        "Shahar Tsiper",
+        "Alona Golts"
+      ],
+      "boost_hits": [
+        "llm",
+        "reasoning"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06029v1",
+      "published": "2026-12-03T16:36:51+00:00",
+      "recommendation": "Read closely",
+      "score": 14,
+      "summary": "Likely relevant to Diffusion Language Models. Masked Diffusion LLMs can accelerate language generation through parallel decoding, but unmasking incompatible token combinations can degrade quality.",
+      "title": "Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs",
+      "topics": [
+        {
+          "id": "diffusion_language_models",
+          "keywords": [
+            "diffusion llm",
+            "masked diffusion"
+          ],
+          "label": "Diffusion Language Models",
+          "score": 10
+        }
+      ],
+      "updated": "2026-12-03T16:36:51+00:00",
+      "url": "http://arxiv.org/abs/2612.06029v1"
+    },
+    {
+      "abstract": "Long-context generation must integrate distant evidence while controlling the cost of repeated token prediction. We present LaLanD (Linear Attention Language Diffusion), which combines absorbing-mask diffusion with bidirectional RWKV-7 recurrence. Each round predicts unresolved tokens from the observed context and previously revealed answer tokens. Independently parameterized forward and reverse RWKV-7 streams are combined by a token- and feature-dependent gate. Noise-level modulation conditions the fused representation on the denoising stage. This design integrates visible evidence from both directions within each pass, while the evolving answer canvas supplies updated conditioning across rounds. LaLanD 1.3B, trained from scratch on 120B DCLM tokens, achieves lower masked-diffusion perplexity estimates on five of seven test corpora than published full-attention MDLM and DiffuMamba results at the same DCLM token budget. Its six-task zero-shot accuracy reaches 40.11%, competitive with the 7.2B RWKV-pretrained B$^3$D-RWKV and above DiffuMamba. LaLanD also leads DiffuMamba on 14 of 16 LongBench-derived tasks, including all seven reading tasks, and preserves a 64K-to-1K relative perplexity of 0.901 versus 21.720. With fixed-size recurrent states, its $K$ full-canvas denoising rounds require $O(K(H+N))$ sequence-mixing operations.",
+      "arxiv_id": "2612.05460v1",
+      "authors": [
+        "Jiaquan Zhang",
+        "Yunbo Long",
+        "Pengze Li",
+        "Zihang Zeng",
+        "Xi Chen"
+      ],
+      "boost_hits": [],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.05460v1",
+      "published": "2026-12-03T10:51:49+00:00",
+      "recommendation": "Read closely",
+      "score": 14,
+      "summary": "Likely relevant to Model Architecture, Diffusion Language Models. Long-context generation must integrate distant evidence while controlling the cost of repeated token prediction.",
+      "title": "Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "mamba",
+            "linear attention"
+          ],
+          "label": "Model Architecture",
+          "score": 9
+        },
+        {
+          "id": "diffusion_language_models",
+          "keywords": [
+            "language diffusion"
+          ],
+          "label": "Diffusion Language Models",
+          "score": 5
+        }
+      ],
+      "updated": "2026-12-03T10:51:49+00:00",
+      "url": "http://arxiv.org/abs/2612.05460v1"
     },
     {
       "abstract": "Masked diffusion large language models (dLLMs) have advanced rapidly and now perform competitively with autoregressive (AR) models. However, machine unlearning for dLLMs remains underexplored. Most existing unlearning methods are designed for AR models and may not transfer directly. We show that naively adapting gradient ascent (GA) and negative preference optimization (NPO) by replacing the intractable likelihood with its evidence lower bound (ELBO) fails to achieve selective forgetting. The model often collapses into empty outputs and then relearns the forget set together with the retain set. For NPO, this substitution also biases the likelihood ratio by the difference between the Jensen gaps of the model being unlearned and its reference. We remove this bias with Ordered NPO (NPO-Ord), which computes the ratio along a single order that mimics the generation trajectory, and find that it forgets more selectively. Building on these findings, we propose SATU (Self-Anchored Generation-Trajectory Unlearning), which aligns unlearning updates with the model's generation trajectory and uses the predictions of a frozen copy of the model on earlier, more heavily masked states as self-anchored target distributions. These distributions provide plausible alternative predictions that suppress the forgotten answers without requiring any external model. Experiments on TOFU and MUSE News with LLaDA and Dream show that the models unlearned by SATU perform close to models retrained without the forget set on both the forget and retain data.",
@@ -9211,6 +9299,154 @@
       "url": "http://arxiv.org/abs/2607.11586v1"
     },
     {
+      "abstract": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark.",
+      "arxiv_id": "2612.06276v1",
+      "authors": [
+        "Aviv Bick",
+        "Arshia Afzal",
+        "Roger Waleffe",
+        "Aakash Lahoti",
+        "Mostofa Patwary",
+        "Mohammad Shoeybi",
+        "Bryan Catanzaro",
+        "Eric P. Xing",
+        "Albert Gu"
+      ],
+      "boost_hits": [
+        "inference"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06276v1",
+      "published": "2026-12-03T18:52:12+00:00",
+      "recommendation": "Worth scanning",
+      "score": 7,
+      "summary": "Likely relevant to Model Architecture. Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels.",
+      "title": "Not Every Token Deserves Softmax",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "linear attention",
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 6
+        }
+      ],
+      "updated": "2026-12-03T18:52:12+00:00",
+      "url": "http://arxiv.org/abs/2612.06276v1"
+    },
+    {
+      "abstract": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
+      "arxiv_id": "2612.06003v1",
+      "authors": [
+        "Adnen Abdessaied",
+        "Ravichandra Addanki",
+        "Axel Sauer",
+        "Dustin Podell",
+        "Robin Rombach"
+      ],
+      "boost_hits": [
+        "reasoning"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06003v1",
+      "published": "2026-12-03T16:17:19+00:00",
+      "recommendation": "Worth scanning",
+      "score": 7,
+      "summary": "Likely relevant to Diffusion Language Models. We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding.",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "topics": [
+        {
+          "id": "diffusion_language_models",
+          "keywords": [
+            "discrete diffusion"
+          ],
+          "label": "Diffusion Language Models",
+          "score": 5
+        }
+      ],
+      "updated": "2026-12-03T16:17:19+00:00",
+      "url": "http://arxiv.org/abs/2612.06003v1"
+    },
+    {
+      "abstract": "Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart from standard learning dynamics, the MoE layers make explicit, in spectable decision for every input. In this work, we analyze mostly MoE ResNets on CIFAR dataset. We observe that larger LR induces route independence for models with equal training error and load balanced. These are particularly visible at the distribution shift cases. We provide geometry-based rationale supporting this phenomenon. We show that the effect is noticeable across various settings with multiple control experiments offering comprehensive empirical benchmarking.",
+      "arxiv_id": "2612.05919v1",
+      "authors": [
+        "Mateusz Pyla",
+        "Stanisław Jastrzębski",
+        "Igor Podolak"
+      ],
+      "boost_hits": [],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.05919v1",
+      "published": "2026-12-03T15:30:52+00:00",
+      "recommendation": "Worth scanning",
+      "score": 7,
+      "summary": "Likely relevant to Model Architecture. Increasing the learning rate (LR) tends to improve generalisation and robustness.",
+      "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "mixture of experts",
+            "moe"
+          ],
+          "label": "Model Architecture",
+          "score": 7
+        }
+      ],
+      "updated": "2026-12-03T15:30:52+00:00",
+      "url": "http://arxiv.org/abs/2612.05919v1"
+    },
+    {
+      "abstract": "Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir's executable OntologyWorld and receiver-typed Outline VirtualSet algebra. With zero offline LLM calls, raw repositories compile into a normalized 12-definition subject-document ontology whose sentence-scoped SubjectMention incidences raise complete gold-chain connectivity to 88.1%, 69.1%, and 88.9% on MuSiQue, 2WikiMultiHopQA, and HotpotQA. Over this single ontology, Ontology-RAG exposes two modes: Light Mode evaluates one fixed VirtualSet expression across every corpus with zero query LLM calls via residual-gated bipartite propagation and lazy edge-sentence provenance in VirtualSet.rerank; Heavy Mode performs multi-round receiver-typed VirtualSet traversal with pre-execution Generic Constraints Projection (GCP) self-type (~this) inference and member-guided repair. Across 3,000 Wikipedia queries, Light Mode reaches 86.48% macro Recall@5 (+12.64 pp EM / +13.98 F1 in same-reader QA) and Heavy Mode reaches 94.81% Recall@5 (74.36 F1, 1,000 queries); on 2,255 MultiHop-RAG news queries, Light Mode transfers zero-shot at 78.45% Hits@4 (leading Inference at 83.33%) while ontology-free Entitir Hybrid+Rerank+Div. leads explicit-clause queries at 80.71%.",
+      "arxiv_id": "2612.05414v1",
+      "authors": [
+        "Qunhui Zhang"
+      ],
+      "boost_hits": [
+        "llm",
+        "reasoning",
+        "inference"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.05414v1",
+      "published": "2026-12-03T10:18:10+00:00",
+      "recommendation": "Worth scanning",
+      "score": 7,
+      "summary": "Likely relevant to Model Architecture. Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages.",
+      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-03T10:18:10+00:00",
+      "url": "http://arxiv.org/abs/2612.05414v1"
+    },
+    {
       "abstract": "Adaptation of reasoning language models is dominated by data-driven post-training: parameter reweighting tunes the values of existing parameters and harness adaptation tunes the surrounding scaffold, but neither changes what the model computes. We propose Architectural Post-Training (APT), a post-training paradigm whose primary free variable is the architecture rather than the data: APT rewires the pretrained computation graph in place, freezes the backbone, and trains only the inserted modules, preserving the world knowledge and behavioral conventions acquired during pretraining and post-training while costing orders of magnitude less data and compute than training a new architecture from scratch. We validate the paradigm on two model families that are otherwise trained from scratch. Attaching a decision head to a long-context reasoning model turns it into an instant decision model that emits explicit probabilities over a small action set in a single step, replacing verbose chain-of-thought generation with committed decisions. Splitting the Transformer into three stages and iterating a frozen middle core a variable number of times turns it into a looped reasoner, trading explicit chain-of-thought tokens for latent computation. These instantiations are evidence for the paradigm, not its definition. We separate the loosely related work that circulates under the \"System One model\" and \"Recursive Language model\" labels, formulate APT as constrained adaptation of new modules, specify an evaluation protocol on a public leaderboard and on SWE-bench Verified in both wall-clock time and token consumption, and provide a reference implementation.",
       "arxiv_id": "2612.02014v1",
       "authors": [
@@ -12967,6 +13203,80 @@
       ],
       "updated": "2026-07-07T13:34:27+00:00",
       "url": "http://arxiv.org/abs/2607.06269v1"
+    },
+    {
+      "abstract": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame $320\\times512$ video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.",
+      "arxiv_id": "2612.06298v1",
+      "authors": [
+        "Jinbin Bai",
+        "Yuanzhi Zhu",
+        "Zheng Lu",
+        "Aosong Feng",
+        "Zijian Zhou",
+        "Jason Li",
+        "Ming-Hsuan Yang"
+      ],
+      "boost_hits": [
+        "inference"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06298v1",
+      "published": "2026-12-03T18:57:07+00:00",
+      "recommendation": "Worth scanning",
+      "score": 6,
+      "summary": "Likely relevant to Diffusion Language Models. Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation.",
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "topics": [
+        {
+          "id": "diffusion_language_models",
+          "keywords": [
+            "discrete diffusion"
+          ],
+          "label": "Diffusion Language Models",
+          "score": 5
+        }
+      ],
+      "updated": "2026-12-03T18:57:07+00:00",
+      "url": "http://arxiv.org/abs/2612.06298v1"
+    },
+    {
+      "abstract": "Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues \"cat dog cat sun moon\" with \"sun\" and \"cat dog dog sun moon\" with \"moon\". Internally, a variable recording whether each token is A or B in an ABA or ABB pattern is considered an emergent symbol. It is unclear whether the network reads the role from the pattern or from the token itself, the latter being a known reasoning shortcut in neuro-symbolic learning. We prove when the training data cannot distinguish between these two approaches, for example, when \"cat\" and \"sun\" always appear as A, and \"dog\" and \"moon\" always appear as B. Even the common test of swapping all token roles can be fooled by a false solution. Semantic loss, fixed symbolic programs, and training with swapped internal states cannot completely eliminate these solutions, but adding training prompts with various role swaps or using an architecture that only considers which tokens are equal can eliminate them. In experiments with fixed roles and a large vocabulary, a 6-layer transformer trained from scratch initially reads the pattern, then, while maintaining training accuracy, switches to remembering the role of each token. This demonstrates the known transience of in-context learning, while standard interventions on this variable remain successful. With the same training amount, 12-layer transformers mostly keep reading the pattern. Pre-trained Gemma 2 and Llama 3.1 still read the pattern after fine-tuning with fixed roles.",
+      "arxiv_id": "2612.06114v1",
+      "authors": [
+        "Xin Zhang",
+        "Victor S. Sheng"
+      ],
+      "boost_hits": [
+        "large language model",
+        "reasoning"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06114v1",
+      "published": "2026-12-03T17:27:09+00:00",
+      "recommendation": "Worth scanning",
+      "score": 6,
+      "summary": "Likely relevant to Model Architecture. Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task.",
+      "title": "Emergent Symbols or Reasoning Shortcuts?",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-03T17:27:09+00:00",
+      "url": "http://arxiv.org/abs/2612.06114v1"
     },
     {
       "abstract": "Multimodal large language models (MLLMs) are increasingly fine-tuned for domain-specific applications, but such customization makes it challenging to trace the origin and verify the ownership of derivative models. Existing copyright tracking methods typically optimize triggers by adversarially updating the entire model, without considering the heterogeneous functional roles of different layers and parameters. Such global optimization may introduce perturbations unrelated to stable response mechanisms, weakening the association between triggers and transferable model behaviors. We observe that trigger inheritance is closely related to the functional components responsible for ownership-related responses, which provide more stable carriers for provenance information across derivative models. Based on this observation, we propose OriginTrace, a hierarchical trigger learning framework for provenance tracking of derivative MLLMs. OriginTrace first establishes general response awareness at the layer level by measuring each layer's consistent contribution to diverse multimodal responses. It then establishes trigger response awareness at the parameter level through a trigger response-aware score, localizing parameters that respond strongly to trigger inputs within the selected layers. Adversarial trigger optimization is restricted to this hierarchical response-aware subset, encouraging the generated triggers to remain robust to behaviorally relevant model changes after adaptation.Extensive experiments across diverse MLLM architectures and specialized adaptations demonstrate that OriginTrace achieves robust black-box provenance tracking while reducing false activations on unrelated models. Code is at https://github.com/kunzhan/OriginTrace",
@@ -20068,6 +20378,84 @@
       "url": "http://arxiv.org/abs/2607.06327v1"
     },
     {
+      "abstract": "Fine-tuning pretrained diffusion models to optimize downstream utilities is central to their real-world deployment. Existing fine-tuning methods typically optimize average performance under the training distribution but can be vulnerable to test-time distribution shifts. We study shifts in group proportions, such as changes in the relative frequencies of text-prompt categories or protein-backbone classes. To address these shifts, we propose Group Distributionally Robust Generative Optimization (GDRGO), which maximizes worst-case expected reward over a prescribed uncertainty set of group mixtures. Unlike prior approaches that alternate between group-weight estimation and model update, we derive an exact reformulation that decomposes GDRGO into a lightweight group-weight optimization followed by a single fine-tuning run with a specific reward. This decomposition allows to bypass repeated model evaluation to update adversarial group weights during fine-tuning, substantially improving computational efficiency. Experiments on 2D illustrative settings, text-to-image generation with continuous diffusion models, and protein inverse folding with discrete diffusion models demonstrate the practical effectiveness of GDRGO.",
+      "arxiv_id": "2612.06059v1",
+      "authors": [
+        "Zifan Wang",
+        "Amir Mohammad Karimi Mamaghan",
+        "Riccardo De Santi",
+        "Ya-Ping Hsieh",
+        "Stefan Bauer",
+        "Michael M. Zavlanos",
+        "Andreas Krause",
+        "Karl H. Johansson"
+      ],
+      "boost_hits": [],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06059v1",
+      "published": "2026-12-03T16:51:35+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 5,
+      "summary": "Likely relevant to Diffusion Language Models. Fine-tuning pretrained diffusion models to optimize downstream utilities is central to their real-world deployment.",
+      "title": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+      "topics": [
+        {
+          "id": "diffusion_language_models",
+          "keywords": [
+            "discrete diffusion"
+          ],
+          "label": "Diffusion Language Models",
+          "score": 5
+        }
+      ],
+      "updated": "2026-12-03T16:51:35+00:00",
+      "url": "http://arxiv.org/abs/2612.06059v1"
+    },
+    {
+      "abstract": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min restarts across 1-4 GPUs, while in-place patching and host dynamic updaters silently replay stale graphs, deadlock lockstep collectives, or mask bugs behind residual warm state. We present RSInfer, an LLM serving engine re-architected for fast, safe, and accountable RSI. RSInfer keeps early GPU binding on the data plane while turning state ownership, bindings, and identity into statically checked control-plane contracts. A stable, domain-agnostic microkernel decouples resident state units from stateless logic units so all serving code reloads in place in seconds (fast); typed GPU bindings (live, by-address, by-value) drive minimal rebuilds under a TLA+-checked epoch-aligned multi-rank transaction (safe); and canonical state identities pair residue-free reverts with asynchronous cold-start verification (accountable). RSInfer commits 1-GPU code and configuration edits in 1.00-2.22 s (32x-99x faster than warm vLLM/SGLang restarts) and 4-GPU graph reloads in a 5.18 s median. Across 4-12 h autonomous campaigns on three 27B-1.0T models (1-4 GPUs), it blocks 12 silent-corrupting kernels, reverts regressions with zero HBM residue, and catches a warm-masked cold-start bug. All three evolved engines outperform SGLang and prefix-cached DeepInfer, reaching 19.0%-31.8% higher output throughput on unseen 256K AgentX traces and 1.74x higher peak throughput on colocated 1.0T MoE traffic.",
+      "arxiv_id": "2612.05815v1",
+      "authors": [
+        "Tianyuan Wu",
+        "Wei Gao",
+        "Ruibo Fan",
+        "Chaokun Chang",
+        "Hanfeng Lu",
+        "Yuechen Tao",
+        "Yinghao Yu",
+        "Wei Wang"
+      ],
+      "boost_hits": [
+        "llm"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.05815v1",
+      "published": "2026-12-03T14:33:49+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 5,
+      "summary": "Likely relevant to Model Architecture. In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes.",
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "moe"
+          ],
+          "label": "Model Architecture",
+          "score": 3
+        }
+      ],
+      "updated": "2026-12-03T14:33:49+00:00",
+      "url": "http://arxiv.org/abs/2612.05815v1"
+    },
+    {
       "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts (MoE) training without routing replay, yet token-level SC leaves substantial drift because each token also shifts that sequence ratio. We introduce sequence-level score centering (SeqSC), which cancels this drift for sequence-level RL by subtracting each token's expected weighted score. Replacing post-hoc bounds with optional stopping on a mean-one running ratio keeps those expected weights in closed form at every prefix, making centering exact for any policy and sampler. Applied to three sequence-level RL methods (Seq-TIS, GSPO, and TOPR), SeqSC trains Qwen3 models from 4B to 30B with zero collapses under quantized, noisy, and stale samplers. Across fifteen mismatch settings, it improves mean evaluation accuracy over SC by 14.6 points for Seq-TIS, 12.7 points for GSPO, and 6.6 points for TOPR. On Qwen3-30B-A3B without routing replay, SeqSC achieves the highest evaluation accuracy and reduces the training steps needed to match SC by roughly half at no extra per-step cost, enabling fast, stable MoE RL post-training.",
       "arxiv_id": "2612.02448v1",
       "authors": [
@@ -25357,6 +25745,117 @@
       ],
       "updated": "2026-07-08T07:08:50+00:00",
       "url": "http://arxiv.org/abs/2607.07077v1"
+    },
+    {
+      "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+      "arxiv_id": "2612.06223v1",
+      "authors": [
+        "Andy Zeyi Liu",
+        "Hoaran Sun",
+        "Yagiz Devre",
+        "Lukas Kuhn",
+        "Michael Li",
+        "Lucas Maes",
+        "Lucas Baker",
+        "Randall Balestriero",
+        "John Sous"
+      ],
+      "boost_hits": [
+        "pretraining",
+        "scaling"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06223v1",
+      "published": "2026-12-03T18:29:31+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 4,
+      "summary": "Likely relevant to Model Architecture. The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics.",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-03T18:29:31+00:00",
+      "url": "http://arxiv.org/abs/2612.06223v1"
+    },
+    {
+      "abstract": "Recent LLMs can compare and annotate different language versions of a text with high accuracy -- our evaluation shows that they can predict a diff-like data structure that visualizes differences between cross-lingual text versions. However, this process is too slow for real-time applications, which motivates distillation into a more efficient architecture. This paper presents a family of encoder models trained on LLM-annotated sentence pairs between English and 42 other languages. We first distill these annotations into the encoder, then fine-tune on in-domain labels. Experiments on two text domains show that this two-stage training improves downstream accuracy and enables cross-lingual transfer. Overall, the best encoder model reaches 86%-96% of the LLM teacher's accuracy. However, transfer between domains remains a challenge for encoder models.",
+      "arxiv_id": "2612.05725v1",
+      "authors": [
+        "Jannis Vamvas",
+        "Michelle Wastl",
+        "Rico Sennrich"
+      ],
+      "boost_hits": [
+        "llm"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.05725v1",
+      "published": "2026-12-03T14:00:10+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 4,
+      "summary": "Likely relevant to Model Architecture. Recent LLMs can compare and annotate different language versions of a text with high accuracy -- our evaluation shows that they can predict a diff-like data structure that visualizes differences between cross-lingual text versions.",
+      "title": "SensiDiff: Distilling Structured Text Comparison into Encoder Models",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-03T14:00:10+00:00",
+      "url": "http://arxiv.org/abs/2612.05725v1"
+    },
+    {
+      "abstract": "Large language models generate linguistic representations conditional on their input. Their design, however, does not by itself ensure that the resulting conditional probability measures are epistemologically admissible. Probabilistic calibration addresses predictive uncertainty, but even a calibrated distribution may fail to meet a physical, structural, or domain-specific constraint. We propose a framework based on probabilistic operators for epistemological control within generative systems, in which we introduce a stochastic knowledge model (SKM) that leverages selected sources to define admissible conditional probability measures. An intrinsically stochastic neural architecture, termed an Epistemic Probabilistic Neural Network (EPNN), is trained with a criterion that combines the negative log-likelihood of observed targets with an SKM cross-entropy term. At the population level, this criterion fits the EPNN family of predictive conditional densities to a convex mixture of the data and SKM conditional densities by minimizing the Kullback--Leibler divergence from the mixture to the model. When grafted onto a large language model, the trained EPNN modulates the induced proposal probability measure in observation space without altering the internal linguistic architecture. Epistemological control is therefore implemented at the level of conditional probability measures rather than individual realizations. We formalize the conceptual architecture and discuss extensions.",
+      "arxiv_id": "2612.03993v1",
+      "authors": [
+        "Christian Soize"
+      ],
+      "boost_hits": [
+        "large language model"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.03993v1",
+      "published": "2026-12-02T15:20:14+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 4,
+      "summary": "Likely relevant to Model Architecture. Large language models generate linguistic representations conditional on their input.",
+      "title": "A probabilistic operator framework for epistemological control in large language models",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-02T15:20:14+00:00",
+      "url": "http://arxiv.org/abs/2612.03993v1"
     },
     {
       "abstract": "Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the set of rows attention averages over. While these models perform well in low-data regimes, current state-of-the-art models employ context curation to generalize over larger datasets. Existing curation methods either sharpen attention with a temperature or shrink the context with nearest-neighbour retrieval. We prove that temperature scaling faces an inherent trade-off: a single scalar must balance suppressing the uninformative tail against preserving the attention mass over the entire informative set. Retrieval avoids this trade-off by explicitly selecting which samples enter the context in the first place. Yet in doing so, it uses row similarity as a proxy for the attention that the model would assign to each row. We address the limitations of both curation types with a new model-agnostic mechanism: Tabular Selective Attention (TSA). TSA learns a non-negative score for each test/training-row pair that reshapes the attention distribution into one that favours all informative samples rather than just a subset. Across different architectures, such as TabICLv2 and TabDPT, TSA outperforms existing curation methods on the TabArena benchmark. Leveraging these TSA scores to prune uninformative rows from context, we can speed up its inference while largely preserving accuracy. Code can be found at https://github.com/daniallegue/TSA.",
@@ -32453,6 +32952,115 @@
       ],
       "updated": "2026-07-07T15:00:46+00:00",
       "url": "http://arxiv.org/abs/2607.06364v1"
+    },
+    {
+      "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
+      "arxiv_id": "2612.06312v1",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ],
+      "boost_hits": [
+        "inference"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06312v1",
+      "published": "2026-12-03T18:59:23+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 3,
+      "summary": "Likely relevant to Model Architecture. Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments.",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-03T18:59:23+00:00",
+      "url": "http://arxiv.org/abs/2612.06312v1"
+    },
+    {
+      "abstract": "Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where to look and what to do from offline global view trajectories. Our model uses a differentiable crop to learn where to look from full-frame trajectories during training and a hard crop during inference, ensuring that it cannot access full-frame observations. On RoboMimic and Push-T, our models are competitive with full-frame policies (with comparable architecture) while reducing the computational cost in both training and inference. We additionally use the LIBERO-Spatial benchmark to study where narrow glimpses struggle. Code is available at https://github.com/ijay-narang/GlimpseBC.",
+      "arxiv_id": "2612.06251v1",
+      "authors": [
+        "Ijay Narang",
+        "Jia Deng"
+      ],
+      "boost_hits": [
+        "inference"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06251v1",
+      "published": "2026-12-03T18:43:32+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 3,
+      "summary": "Likely relevant to Model Architecture. Visual policies often process entire camera frames at every step, despite only small regions being relevant to control.",
+      "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-03T18:43:32+00:00",
+      "url": "http://arxiv.org/abs/2612.06251v1"
+    },
+    {
+      "abstract": "Learning expressive and transferable representations from unstructured 3D data remains a fundamental challenge. Existing backbones rely on symmetric U-Net architectures with large parametric decoders and feature skip connections. While successful in 2D, these designs need rethinking for the 3D domain, where point coordinates, which define the underlying geometric manifold on which feature representations are learned, are sensitive to sensor-specific sampling patterns. In such architectures, skip connections allow low-level coordinate cues to bypass the semantic bottleneck, leading the model to overfit to local spatial patterns rather than learning robust, transferable semantic abstractions. We rethink this design and introduce Point Clustering Encoders (PCE), a minimal, decoder-free network that treats point cloud processing as a hierarchy of end-to-end learned spatial supertokens. At the core of PCE is our Reversible Attention Pooling (RAP) layer, which models hierarchical downsampling as a (time-)reversible Markov chain. By coupling upsampling to the reverse chain, we eliminate the need for traditional decoders; the task of representation learning is fully delegated to the encoder. PCE achieves competitive or improved segmentation accuracy with fewer parameters in fully supervised and self-supervised outdoor LiDAR settings and indoor open-vocabulary segmentation with mask-text supervision. Refining RAP groupings and an affine head with fixed encoder blocks naturally enables parameter-efficient fine-tuning: 4.7M trainable parameters (12% of full PCE) achieve mIoU comparable to fully fine-tuning Sonata (124.8M). PCE also supports adaptive inference-time pruning and generalizes to scenes of up to 6.5M points.",
+      "arxiv_id": "2612.06017v1",
+      "authors": [
+        "Evangelos Chatzipantazis",
+        "Guillem Brasó",
+        "Cristiano Saltori",
+        "Sérgio Agostinho",
+        "Kostas Daniilidis",
+        "Aljoša Ošep",
+        "Laura Leal-Taixé"
+      ],
+      "boost_hits": [
+        "inference"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "digest_date": "2026-12-04",
+      "pdf_url": "https://arxiv.org/pdf/2612.06017v1",
+      "published": "2026-12-03T16:27:57+00:00",
+      "recommendation": "Maybe relevant",
+      "score": 3,
+      "summary": "Likely relevant to Model Architecture. Learning expressive and transferable representations from unstructured 3D data remains a fundamental challenge.",
+      "title": "Point Clustering Encoders",
+      "topics": [
+        {
+          "id": "model_architecture",
+          "keywords": [
+            "architecture"
+          ],
+          "label": "Model Architecture",
+          "score": 2
+        }
+      ],
+      "updated": "2026-12-03T16:27:57+00:00",
+      "url": "http://arxiv.org/abs/2612.06017v1"
     },
     {
       "abstract": "Reward-based alignment has become a key technique for improving diffusion and flow models. Existing reward models, however, operate on decoded images and recent latent reward models remain tightly coupled to specific generators, requiring repeated large-scale preference training for each diffusion architecture. Consequently, latent reward evaluation has yet to become a reusable infrastructure for alignment. In this work, we target a reusable latent reward interface consisting of LATENT CRITIC and LATENT BRIDGE. LATENT CRITIC predicts human preference directly from noisy diffusion latents using features extracted from a frozen diffusion backbone, enabling decoding-free reward evaluation at arbitrary noise levels with a single forward pass. LATENT BRIDGE further aligns heterogeneous latent spaces to a shared canonical representation without additional preference annotations or retraining of the critic. Together, they amortize the cost of latent reward modeling across both architectures and alignment pipelines, replacing repeated large-scale preference training with inexpensive annotation-free latent adaptation. Experiments on multiple diffusion backbones demonstrate that the proposed framework enables a single frozen critic to be reused across heterogeneous generators for both post-training and inference-time alignment, while achieving up to 1.36 times faster post-training and 1.77 times faster inference without sacrificing alignment quality.",
