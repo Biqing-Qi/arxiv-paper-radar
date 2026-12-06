@@ -1,6 +1,6 @@
-# Daily arXiv Paper Radar - 2026-12-05
+# Daily arXiv Paper Radar - 2026-12-06
 
-Generated at 2026-12-05 12:07 CST.
+Generated at 2026-12-06 11:43 CST.
 
 No new papers matched the configured topics today.
 
