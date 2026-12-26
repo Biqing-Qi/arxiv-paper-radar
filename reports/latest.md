@@ -1,161 +1,221 @@
-# Daily arXiv Paper Radar - 2026-12-25
+# Daily arXiv Paper Radar - 2026-12-26
 
-Generated at 2026-12-25 10:57 CST.
+Generated at 2026-12-26 10:47 CST.
 
-Found **13** new paper(s).
+Found **18** new paper(s).
 
-### Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts
+### SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models
+
+- Recommendation: **Read closely**
+- Score: `14`
+- Topics: Model Architecture
+- Authors: Apurba Prasad Padhy, Fernando Camacho, Saibal Mukhopadhyay
+- Published: 2026-12-24 21:40 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40980v1) / [PDF](https://arxiv.org/pdf/2612.40980v1)
+- Matched keywords: `long context, mamba, state space model`
+
+Likely relevant to Model Architecture. State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale.
+
+### Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction
 
 - Recommendation: **Read closely**
 - Score: `11`
 - Topics: Model Architecture
-- Authors: Arman Sarvardin, Adiyet Yerlanuly
-- Published: 2026-12-24 04:49 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.39960v1) / [PDF](https://arxiv.org/pdf/2612.39960v1)
-- Matched keywords: `long context, moe`
+- Authors: Pritam Bikram, Shubhajyoti Das, Arindam Biswas, Bhargab B. Bhattacharya
+- Published: 2026-12-24 19:48 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40837v1) / [PDF](https://arxiv.org/pdf/2612.40837v1)
+- Matched keywords: `architecture, mamba, recurrent architecture`
 
-Likely relevant to Model Architecture. Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs.
+Likely relevant to Model Architecture. Accurate traffic speed prediction is a fundamental requirement for Intelligent Transportation Systems to mitigate congestion, economic losses, and environmental impact.
 
-### MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference
+### Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks
 
 - Recommendation: **Read closely**
-- Score: `10`
+- Score: `11`
+- Topics: Diffusion Language Models, Model Architecture
+- Authors: Yujian Chen, Hao Jiang, Mingzhi Zhang, Yimeng Chen, et al.
+- Published: 2026-12-24 13:45 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40371v1) / [PDF](https://arxiv.org/pdf/2612.40371v1)
+- Matched keywords: `architecture, diffusion language model`
+
+Likely relevant to Diffusion Language Models, Model Architecture. Continuous diffusion language models (CDLMs) generate multiple text tokens by jointly denoising continuous token representation sequences.
+
+### CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps
+
+- Recommendation: **Worth scanning**
+- Score: `9`
 - Topics: Diffusion Language Models
-- Authors: Yuchen Lou, Xiaotian Wang, Minshuo Chen, Chang-Han Rhee
-- Published: 2026-12-24 04:00 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.39913v1) / [PDF](https://arxiv.org/pdf/2612.39913v1)
-- Matched keywords: `discrete diffusion, masked diffusion`
+- Authors: Mingzhi Zhang, Weijian Luo, Tianyang Hu, Jun S. Liu
+- Published: 2026-12-25 01:59 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.41338v1) / [PDF](https://arxiv.org/pdf/2612.41338v1)
+- Matched keywords: `diffusion language model`
 
-Likely relevant to Diffusion Language Models. Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation.
+Likely relevant to Diffusion Language Models. Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising.
 
-### Learning Efficient Linguistic Protocols for Agent Communication
+### HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models
 
 - Recommendation: **Worth scanning**
 - Score: `9`
 - Topics: Model Architecture
-- Authors: Zheng Wei Lim, Ivan Titov
-- Published: 2026-12-24 02:26 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.39676v1) / [PDF](https://arxiv.org/pdf/2612.39676v1)
-- Matched keywords: `architecture`
+- Authors: Xuerui Qiu, FangZhi Zhong, Shaowei Gu, Jianing Liu, et al.
+- Published: 2026-12-25 01:16 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.41283v1) / [PDF](https://arxiv.org/pdf/2612.41283v1)
+- Matched keywords: `architecture, efficient attention, linear attention`
 
-Likely relevant to Model Architecture. Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead.
+Likely relevant to Model Architecture. While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation.
 
-### Positional Inference for Stronger Attacks on Language Models
-
-- Recommendation: **Worth scanning**
-- Score: `7`
-- Topics: Model Architecture
-- Authors: Chia Wei Fong, Matthew Wicker
-- Published: 2026-12-24 01:38 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.39591v1) / [PDF](https://arxiv.org/pdf/2612.39591v1)
-- Matched keywords: `architecture`
-
-Likely relevant to Model Architecture. Optimization-based adversarial attacks on large language models (LLMs) perform coordinate descent over a fixed set of token positions.
-
-### Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift
+### GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs
 
 - Recommendation: **Worth scanning**
-- Score: `6`
-- Topics: Model Architecture
-- Authors: Taolin Zhang, Hanyu Wang, Weizhi Du, Tingyuan Hu, et al.
-- Published: 2026-12-24 10:43 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.40208v1) / [PDF](https://arxiv.org/pdf/2612.40208v1)
-- Matched keywords: `architecture`
+- Score: `9`
+- Topics: Diffusion Language Models, Model Architecture
+- Authors: Honjar Xing
+- Published: 2026-12-24 13:02 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40315v1) / [PDF](https://arxiv.org/pdf/2612.40315v1)
+- Matched keywords: `diffusion language model, moe`
 
-Likely relevant to Model Architecture. Knowledge editing for large language models is usually developed and evaluated in isolated settings.
+Likely relevant to Diffusion Language Models, Model Architecture. Diffusion language models denoise a whole canvas of positions at once, and the largest open ones are mixture-of-experts, which puts almost all of their weight in the expert tensors.
 
-### Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference
+### Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
 
 - Recommendation: **Worth scanning**
-- Score: `6`
+- Score: `8`
 - Topics: Model Architecture
-- Authors: Mitchell Fream, Sun A Cho, Nathan Beckmann, Brandon Lucia
-- Published: 2026-12-24 07:10 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.40067v1) / [PDF](https://arxiv.org/pdf/2612.40067v1)
-- Matched keywords: `sparse attention`
+- Authors: Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, et al.
+- Published: 2026-12-25 02:56 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.41432v1) / [PDF](https://arxiv.org/pdf/2612.41432v1)
+- Matched keywords: `architecture`
 
-Likely relevant to Model Architecture. Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache.
+Likely relevant to Model Architecture. Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.
 
-### Adaptive Macro Learning
+### CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows
+
+- Recommendation: **Worth scanning**
+- Score: `8`
+- Topics: Model Architecture
+- Authors: Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, et al.
+- Published: 2026-12-25 01:55 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.41332v1) / [PDF](https://arxiv.org/pdf/2612.41332v1)
+- Matched keywords: `architecture`
+
+Likely relevant to Model Architecture. Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts.
+
+### DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing
+
+- Recommendation: **Worth scanning**
+- Score: `8`
+- Topics: Model Architecture
+- Authors: Deyu Kong, Ping Yu
+- Published: 2026-12-24 22:30 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.41054v1) / [PDF](https://arxiv.org/pdf/2612.41054v1)
+- Matched keywords: `architecture, recurrent architecture`
+
+Likely relevant to Model Architecture. Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restoration in hybrid recurrent architectures.
+
+### Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?
+
+- Recommendation: **Worth scanning**
+- Score: `8`
+- Topics: Diffusion Language Models
+- Authors: Simeon Allmendinger, Lars Böcking, Benedikt Hahn, Céline Marquet, et al.
+- Published: 2026-12-24 15:27 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40478v1) / [PDF](https://arxiv.org/pdf/2612.40478v1)
+- Matched keywords: `diffusion language model`
+
+Likely relevant to Diffusion Language Models. For a large language model, the source of uncertainty determines the appropriate response.
+
+### Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice
 
 - Recommendation: **Maybe relevant**
 - Score: `5`
 - Topics: Model Architecture
-- Authors: Richa Rastogi, Thorsten Joachims
-- Published: 2026-12-24 09:27 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.40148v1) / [PDF](https://arxiv.org/pdf/2612.40148v1)
-- Matched keywords: `long context`
+- Authors: Hao Wang, Jiayi Ding
+- Published: 2026-12-24 16:53 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40610v1) / [PDF](https://arxiv.org/pdf/2612.40610v1)
+- Matched keywords: `architecture`
 
-Likely relevant to Model Architecture. Interactive learning for long-horizon tasks, such as LLM-based agentic tasks, recommender systems, and dialogue systems is crucial for real world deployment.
+Likely relevant to Model Architecture. Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs.
 
-### SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution
+### SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention
+
+- Recommendation: **Maybe relevant**
+- Score: `5`
+- Topics: Model Architecture
+- Authors: Bao Nguyen, Dimitris Tsaras, Hieu Trung Nguyen, Ruifeng She, et al.
+- Published: 2026-12-24 13:13 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40324v1) / [PDF](https://arxiv.org/pdf/2612.40324v1)
+- Matched keywords: `sparse attention`
+
+Likely relevant to Model Architecture. Sparse attention uses only a small part of the KV cache at each decoding step, while cluster-based indices rank and estimate groups of keys through their centroids.
+
+### Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers
 
 - Recommendation: **Maybe relevant**
 - Score: `4`
 - Topics: Model Architecture
-- Authors: Ting Liu
-- Published: 2026-12-23 19:10 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.38845v1) / [PDF](https://arxiv.org/pdf/2612.38845v1)
+- Authors: Hossein Sholehrasa, Xuan Xu, Shahzad Raza, Doina Caragea, et al.
+- Published: 2026-12-25 01:42 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.41316v1) / [PDF](https://arxiv.org/pdf/2612.41316v1)
 - Matched keywords: `architecture`
 
-Likely relevant to Model Architecture. Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality.
+Likely relevant to Model Architecture. The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation.
 
-### Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding
-
-- Recommendation: **Maybe relevant**
-- Score: `3`
-- Topics: Model Architecture
-- Authors: Youhuizi Li, Jiapeng Zhou, Yuyu Yin, Yichen Li
-- Published: 2026-12-24 11:45 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.40254v1) / [PDF](https://arxiv.org/pdf/2612.40254v1)
-- Matched keywords: `moe`
-
-Likely relevant to Model Architecture. Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$.
-
-### Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers
+### A Progressively Compensated Linear Indexer for Sparse Attention
 
 - Recommendation: **Maybe relevant**
 - Score: `3`
 - Topics: Model Architecture
-- Authors: Wenqi Zeng, Haotian Ma, YuAng Chen
-- Published: 2026-12-24 10:54 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.40216v1) / [PDF](https://arxiv.org/pdf/2612.40216v1)
+- Authors: Gramsci Li, Heng Xu, Lele Yang, Zhu Meng, et al.
+- Published: 2026-12-25 01:45 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.41318v1) / [PDF](https://arxiv.org/pdf/2612.41318v1)
 - Matched keywords: `sparse attention`
 
-Likely relevant to Model Architecture. Sparse attention accelerates video diffusion by computing selected blocks exactly and approximating the rest.
+Likely relevant to Model Architecture. A few index heads can identify which keys deserve full scoring even when those heads cannot reliably select the final attention set.
 
-### Design and Analysis of Nano Medical Foundation Models
+### LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning
 
 - Recommendation: **Maybe relevant**
 - Score: `3`
 - Topics: Model Architecture
-- Authors: Yen-Che Hsiao, Abhishek Dutta
-- Published: 2026-12-24 03:05 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.39824v1) / [PDF](https://arxiv.org/pdf/2612.39824v1)
+- Authors: Sihai Liu, Jiangliu Wang
+- Published: 2026-12-24 18:29 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40732v1) / [PDF](https://arxiv.org/pdf/2612.40732v1)
 - Matched keywords: `architecture`
 
-Likely relevant to Model Architecture. This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA).
+Likely relevant to Model Architecture. Joint-Embedding Predictive Architecture (JEPA) offers a promising route to model-based control by predicting future latent dynamics.
 
-### Toward autonomous curation of large-scale thermoelectric plot data
-
-- Recommendation: **Maybe relevant**
-- Score: `3`
-- Topics: Model Architecture
-- Authors: Yifan Sun, Zhi Li, Heyang Chen, Yang Liu, et al.
-- Published: 2026-12-23 23:50 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.39387v1) / [PDF](https://arxiv.org/pdf/2612.39387v1)
-- Matched keywords: `moe`
-
-Likely relevant to Model Architecture. Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data.
-
-### Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery
+### Does Sparse Attention Fail the Heads That Copy?
 
 - Recommendation: **Maybe relevant**
 - Score: `3`
 - Topics: Model Architecture
-- Authors: Yunho Maeng
-- Published: 2026-12-23 21:12 CST
-- Links: [arXiv](http://arxiv.org/abs/2612.39059v1) / [PDF](https://arxiv.org/pdf/2612.39059v1)
+- Authors: Rivujit Das, Srirupa Datta
+- Published: 2026-12-24 18:29 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40731v1) / [PDF](https://arxiv.org/pdf/2612.40731v1)
+- Matched keywords: `sparse attention`
+
+Likely relevant to Model Architecture. Sparse attention makes long inputs cheaper by letting each token read only a small number of earlier tokens.
+
+### Certifying Multiple Instance Learning under Sparse Attention Score Perturbations
+
+- Recommendation: **Maybe relevant**
+- Score: `3`
+- Topics: Model Architecture
+- Authors: Mingi Hong
+- Published: 2026-12-24 16:54 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40613v1) / [PDF](https://arxiv.org/pdf/2612.40613v1)
+- Matched keywords: `sparse attention`
+
+Likely relevant to Model Architecture. In attention-based multiple instance learning (MIL), a small subset of instances can collectively dominate a prediction even when individual attention weights are capped.
+
+### KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models
+
+- Recommendation: **Maybe relevant**
+- Score: `3`
+- Topics: Model Architecture
+- Authors: An He, Yao Wang, Haibin Zhang, Yufei Cheng
+- Published: 2026-12-24 15:24 CST
+- Links: [arXiv](http://arxiv.org/abs/2612.40477v1) / [PDF](https://arxiv.org/pdf/2612.40477v1)
 - Matched keywords: `moe`
 
-Likely relevant to Model Architecture. Aligning compact Mixture-of-Experts models for multilingual neutrality requires suppressing biased assertions and evasive refusals without eroding safety or degrading tool calling, translation, and knowledge.
+Likely relevant to Model Architecture. Cross-layer mixed-precision quantization redistributes a fixed key-value (KV) cache budget across layers to mitigate performance losses from low-bit compression.

@@ -7,10 +7,10 @@ Web dashboard: [index.html](index.html)
 
 Latest digest: [reports/latest.md](reports/latest.md)
 
-Latest run: 2026-12-25
+Latest run: 2026-12-26
 
 ## Preview
 
-# Daily arXiv Paper Radar - 2026-12-25
+# Daily arXiv Paper Radar - 2026-12-26
 
-See the full report in [reports/2026-12-25.md](reports/2026-12-25.md).
+See the full report in [reports/2026-12-26.md](reports/2026-12-26.md).
